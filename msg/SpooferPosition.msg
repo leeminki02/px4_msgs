@@ -18,19 +18,4 @@ float32 vz			# Down velocity in NED local frame, (m/s)
 # bitmask 32bit spoofed_mask
 uint32 spoofed_mask
 
-# uint mode: none / absolute / relative(ramp)
-uint8 MODE_NONE = 0         # 0 no spoofing
-uint8 MODE_ABSOLUTE = 1     # 1 absolute (fixed) position
-uint8 MODE_RELATIVE = 2     # 2 relative (ramp) position
-uint8 mode
-
-# offset[3]: maximum position offset delta, NED local frame (m)
-float32 offset_n
-float32 offset_e
-float32 offset_d
-# ramp_progress: progress of the ramp relative to its total duration [0.0, 1.0]
-float32 ramp_progress
-# ramp_rate: rate of change of the ramp progress (i.e., derivative of ramp_progress), (1/s)
-float32 ramp_rate
-
 # TOPICS spoofer_position emitter_position target_position
